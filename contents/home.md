@@ -6,7 +6,7 @@ They are currently a Ph.D student in the Department of Astronomy at the Universi
 
 #### Contact
 
-Email: mhobritz[at]umd.edu
+Email: mhobritz@umd.edu
 
 #### Education
 B.S., Astronomy, University of Washington, 2023-2023
