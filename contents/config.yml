@@ -1,11 +1,11 @@
-title: User Name's Homepage
-page-top-title: User Name
+title: Marshall Hobson-Ritz's Homepage
+page-top-title: Marshall Hobson-Ritz
 top-section-bg-text: The Beautiful Dusty Universe
 backgrounds:
   - static/assets/background/background_0.jpeg
   - static/assets/background/background_1.jpeg
 background-interval-ms: 7000
-background-overlay: 0.52
+background-overlay: 0.7
 copyright-text: '&copy; Sen Li 2023-2026. All Rights Reserved.'
 github-link:
   text: Github
@@ -16,7 +16,7 @@ license-link:
 sections:
   - id: home
     nav: HOME
-    title: User Name&ensp;|&ensp;姓名
+    title: Marshall Hobson-Ritz
     href: '#page-top' # Default to '#<id>' if not specified
   - id: publications
     nav: PUBLICATIONS
