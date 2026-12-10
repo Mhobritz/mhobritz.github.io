@@ -1,6 +1,6 @@
 
 
-[![Mhobritz](https://img.shields.io/badge/senli1073-github-blue?logo=github)](https://github.com/Mhobritz)
+[![Mhobritz](https://img.shields.io/badge/Mhobritz-github-blue?logo=github)](https://github.com/Mhobritz)
 
 They are currently a Ph.D student in the Department of Astronomy at the University of Maryland.
 
